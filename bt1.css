@@ -1,0 +1,30 @@
+.banner {
+    width: 100%;
+    border: 1px solid black;
+    text-align: center;   /* Căn giữa chữ ngang */
+}
+
+.banner-top {
+    height: 100px;
+    background-color: #33f2f2;
+    line-height: 100px;  /* Căn giữa chữ dọc */
+}
+
+.banner-top h1 {
+    margin: 0;
+    font-size: 22px;
+    color: black;
+}
+
+.banner-bottom {
+    height: 50px;
+    background-color: white;
+    line-height: 50px;   /* Căn giữa chữ dọc */
+}
+
+.banner-bottom p {
+    margin: 0;
+    font-size: 12px;
+    font-style: italic;
+    color: black;
+}

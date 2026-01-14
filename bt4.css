@@ -1,0 +1,26 @@
+.services {
+    width: 100%;
+    text-align: center; 
+    background-color: #ccc;
+}
+
+.service-box {
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    background-color: #ffffff;
+
+    display: inline-block; 
+    vertical-align: top;
+}
+
+.service-box h4 {
+    margin-top: 0;
+    color: #00aaff; 
+}
+
+.service-box p {
+    font-size: 14px;
+    color: #555;        
+}

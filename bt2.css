@@ -1,0 +1,21 @@
+.service-card {
+    width: 300px;
+    border: 2px solid #1eff29;
+    border-radius: 10px;
+    text-align: center;
+    padding: 25px;
+    background-color: white;
+
+    margin: 0 auto; 
+}
+
+.service-card h3 {
+    margin: 0 0 10px 0;
+    color: black;
+}
+
+.service-card p {
+    margin: 0;
+    font-size: 14px;
+    color: black;
+}
